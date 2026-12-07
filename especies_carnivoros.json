@@ -1,0 +1,16 @@
+[
+  {
+    "nivelPeligrosidad": 9,
+    "id": "TRX01",
+    "nombreEspecie": "Tirano",
+    "periodo": "Cretácico",
+    "peso": 2500.0
+  },
+  {
+    "nivelPeligrosidad": 10,
+    "id": "VEL01",
+    "nombreEspecie": "Velociraptor",
+    "periodo": "Jurásico",
+    "peso": 800.0
+  }
+]
